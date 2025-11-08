@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-openai
+faiss-cpu
+pypdf
+python-dotenv
+tiktoken
+langchain-community
+langchain-text-splitters
+sentence-transformers 
+ollama
+langchain-classic
+langchain-huggingface
+langchain-ollama

@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# FAISS index
+/faiss_index_store/
+
+# Streamlit config
+.streamlit/
